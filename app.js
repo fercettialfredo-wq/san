@@ -56,7 +56,7 @@ const SCREENS = {
         <div class="login-screen">
             <div class="login-box">
                 <div style="text-align:center; margin-bottom:40px;">
-                    <img src="icons/logo.png" alt="Logo" style="width: 120px; height: auto; margin-bottom: 15px;">
+                    <img src="logo.png" alt="Logo" style="width: 120px; height: auto; margin-bottom: 15px;">
                     <h1 style="color:white; font-size:1.6rem; margin:0;">RAVENS ACCESS SAN ISIDRO</h1>
                     <p style="color:#666; font-size:0.8rem;">Control de Rondines NFC</p>
                 </div>
