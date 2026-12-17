@@ -3,8 +3,8 @@ const CONFIG = {
 };
 
 const STORAGE_KEYS = {
-    RUTA: 'ravensRuta_v5',
-    USER: 'ravensGuardUser_v4'
+    RUTA: 'ravensRuta_v1',
+    USER: 'ravensGuardUser_v1'
 };
 
 
