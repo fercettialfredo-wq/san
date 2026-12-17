@@ -1,4 +1,4 @@
-const CACHE_NAME = 'Ravens-Access-v2';
+const CACHE_NAME = 'Ravens-Access-v3';
 
 const assets = [
   './',
